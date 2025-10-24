@@ -1,0 +1,38 @@
+html,body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+    background-color: #161616;
+    overflow: hidden;
+    transform: scale(1.5);
+}
+.btn{
+    padding: 15px;
+    border: none;
+    outline: none;
+    color: #d95a5a;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+}
+
+.btn::after{
+    content: "";
+    z-index: -1;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.btn:hover{
+    background:linear-gradient(
+        rgb(231, 200, 167),
+        rgb(144, 144, 221),
+        rgb(207, 148, 148),
+        rgb(237, 227, 227)
+    );
+    color: #FFF;
+    transition: 3s;
+}
